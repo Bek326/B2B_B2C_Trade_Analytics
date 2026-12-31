@@ -1,0 +1,201 @@
+customer_id,name,city,region,segment,net_terms,credit_limit_rub,start_date,fast_payer,pay_type
+CUST0001,Customer 001,Saint Petersburg,North-West,indie,30,270000,2024-06-18,True,0
+CUST0002,Customer 002,Krasnodar,South,indie,30,374000,2021-06-22,False,0
+CUST0003,Customer 003,Yekaterinburg,Ural,horeca,60,358000,2021-12-06,False,1
+CUST0004,Customer 004,Krasnodar,South,chain,90,1702000,2024-11-13,False,0
+CUST0005,Customer 005,Moscow,Central,indie,60,387000,2023-08-31,False,1
+CUST0006,Customer 006,Chelyabinsk,Ural,horeca,60,699000,2021-09-17,False,0
+CUST0007,Customer 007,Samara,Volga,indie,60,394000,2023-04-02,False,0
+CUST0008,Customer 008,Moscow,Central,chain,90,660000,2022-11-28,False,0
+CUST0009,Customer 009,Kazan,Volga,chain,60,1376000,2024-12-31,False,2
+CUST0010,Customer 010,Samara,Volga,indie,60,79000,2024-07-06,False,0
+CUST0011,Customer 011,Moscow,Central,chain,30,477000,2023-07-22,True,0
+CUST0012,Customer 012,Kaliningrad,North-West,chain,90,1897000,2021-02-07,False,1
+CUST0013,Customer 013,Chelyabinsk,Ural,indie,30,330000,2023-12-01,False,0
+CUST0014,Customer 014,Tula,Central,indie,60,51000,2024-01-13,True,0
+CUST0015,Customer 015,Kaliningrad,North-West,chain,60,2280000,2021-04-03,False,1
+CUST0016,Customer 016,Saint Petersburg,North-West,horeca,30,411000,2024-03-21,False,2
+CUST0017,Customer 017,Saint Petersburg,North-West,indie,60,188000,2021-11-07,True,0
+CUST0018,Customer 018,Novosibirsk,Siberia,indie,60,169000,2021-04-24,False,1
+CUST0019,Customer 019,Yekaterinburg,Ural,horeca,30,372000,2024-06-26,False,0
+CUST0020,Customer 020,Moscow,Central,chain,60,1871000,2024-12-28,False,1
+CUST0021,Customer 021,Krasnodar,South,chain,60,1443000,2023-07-06,True,0
+CUST0022,Customer 022,Novosibirsk,Siberia,chain,90,437000,2021-08-07,False,0
+CUST0023,Customer 023,Tula,Central,chain,60,2414000,2020-10-21,False,1
+CUST0024,Customer 024,Chelyabinsk,Ural,indie,30,363000,2022-02-04,False,0
+CUST0025,Customer 025,Moscow,Central,chain,90,1958000,2020-07-29,False,1
+CUST0026,Customer 026,Krasnodar,South,horeca,30,331000,2020-11-19,False,0
+CUST0027,Customer 027,Samara,Volga,indie,60,246000,2022-10-11,False,1
+CUST0028,Customer 028,Samara,Volga,indie,60,216000,2020-11-13,False,2
+CUST0029,Customer 029,Moscow,Central,chain,60,2295000,2024-07-24,False,1
+CUST0030,Customer 030,Novosibirsk,Siberia,indie,90,85000,2022-02-28,False,0
+CUST0031,Customer 031,Moscow,Central,indie,30,62000,2022-08-03,False,2
+CUST0032,Customer 032,Tula,Central,indie,30,136000,2022-10-19,False,0
+CUST0033,Customer 033,Moscow,Central,chain,60,507000,2022-10-22,True,0
+CUST0034,Customer 034,Yekaterinburg,Ural,chain,60,834000,2021-11-07,False,0
+CUST0035,Customer 035,Moscow,Central,indie,30,89000,2022-03-25,False,1
+CUST0036,Customer 036,Novosibirsk,Siberia,horeca,60,517000,2022-04-07,False,0
+CUST0037,Customer 037,Samara,Volga,horeca,30,345000,2024-03-26,False,0
+CUST0038,Customer 038,Moscow,Central,horeca,90,321000,2022-02-15,True,0
+CUST0039,Customer 039,Moscow,Central,indie,30,299000,2020-11-11,True,0
+CUST0040,Customer 040,Moscow,Central,indie,30,53000,2023-03-18,True,0
+CUST0041,Customer 041,Samara,Volga,horeca,60,331000,2021-10-15,False,0
+CUST0042,Customer 042,Chelyabinsk,Ural,indie,30,348000,2022-04-02,False,0
+CUST0043,Customer 043,Moscow,Central,chain,60,933000,2023-09-05,False,2
+CUST0044,Customer 044,Chelyabinsk,Ural,indie,60,394000,2020-10-02,False,0
+CUST0045,Customer 045,Moscow,Central,indie,30,260000,2023-04-07,False,0
+CUST0046,Customer 046,Chelyabinsk,Ural,chain,30,462000,2020-11-13,True,0
+CUST0047,Customer 047,Novosibirsk,Siberia,chain,60,1886000,2024-12-19,False,1
+CUST0048,Customer 048,Yekaterinburg,Ural,horeca,30,595000,2023-05-06,False,0
+CUST0049,Customer 049,Samara,Volga,indie,30,227000,2021-01-10,False,2
+CUST0050,Customer 050,Chelyabinsk,Ural,indie,30,397000,2021-08-08,False,0
+CUST0051,Customer 051,Moscow,Central,indie,30,237000,2023-12-19,True,0
+CUST0052,Customer 052,Moscow,Central,indie,60,153000,2022-08-10,True,0
+CUST0053,Customer 053,Moscow,Central,horeca,30,323000,2022-07-20,False,2
+CUST0054,Customer 054,Kazan,Volga,indie,60,243000,2022-06-24,False,0
+CUST0055,Customer 055,Yekaterinburg,Ural,chain,60,1992000,2022-04-14,False,2
+CUST0056,Customer 056,Samara,Volga,chain,60,426000,2020-09-03,False,1
+CUST0057,Customer 057,Chelyabinsk,Ural,indie,30,82000,2020-09-06,False,1
+CUST0058,Customer 058,Moscow,Central,indie,30,102000,2021-10-21,False,2
+CUST0059,Customer 059,Yekaterinburg,Ural,chain,60,2203000,2020-09-23,False,2
+CUST0060,Customer 060,Moscow,Central,horeca,30,700000,2020-10-28,False,2
+CUST0061,Customer 061,Tula,Central,indie,60,309000,2022-09-16,False,1
+CUST0062,Customer 062,Yekaterinburg,Ural,indie,60,86000,2021-11-11,False,2
+CUST0063,Customer 063,Krasnodar,South,indie,60,84000,2024-03-03,True,0
+CUST0064,Customer 064,Samara,Volga,horeca,90,432000,2025-04-19,False,1
+CUST0065,Customer 065,Moscow,Central,horeca,60,389000,2021-06-05,False,1
+CUST0066,Customer 066,Samara,Volga,horeca,60,601000,2022-11-24,False,2
+CUST0067,Customer 067,Moscow,Central,indie,30,182000,2022-02-11,True,0
+CUST0068,Customer 068,Novosibirsk,Siberia,indie,30,168000,2022-10-23,False,2
+CUST0069,Customer 069,Yekaterinburg,Ural,horeca,30,715000,2021-10-17,False,2
+CUST0070,Customer 070,Moscow,Central,chain,60,790000,2020-08-06,False,1
+CUST0071,Customer 071,Moscow,Central,chain,90,494000,2022-08-13,False,0
+CUST0072,Customer 072,Moscow,Central,indie,30,88000,2020-10-25,False,0
+CUST0073,Customer 073,Krasnodar,South,indie,90,365000,2024-10-18,False,2
+CUST0074,Customer 074,Kaliningrad,North-West,chain,60,550000,2024-05-15,False,0
+CUST0075,Customer 075,Yekaterinburg,Ural,chain,60,2176000,2020-12-22,False,1
+CUST0076,Customer 076,Samara,Volga,indie,60,138000,2022-09-22,False,0
+CUST0077,Customer 077,Kazan,Volga,chain,60,1021000,2024-09-20,False,0
+CUST0078,Customer 078,Moscow,Central,indie,30,122000,2023-02-06,False,2
+CUST0079,Customer 079,Krasnodar,South,horeca,60,225000,2024-09-09,True,0
+CUST0080,Customer 080,Saint Petersburg,North-West,chain,90,1344000,2022-10-10,False,0
+CUST0081,Customer 081,Kazan,Volga,indie,30,168000,2024-09-27,True,0
+CUST0082,Customer 082,Samara,Volga,chain,90,2374000,2022-11-01,False,2
+CUST0083,Customer 083,Samara,Volga,horeca,60,517000,2022-04-01,False,0
+CUST0084,Customer 084,Krasnodar,South,chain,60,663000,2022-01-24,False,2
+CUST0085,Customer 085,Moscow,Central,chain,60,743000,2023-05-05,False,1
+CUST0086,Customer 086,Kazan,Volga,chain,90,463000,2020-11-02,False,0
+CUST0087,Customer 087,Saint Petersburg,North-West,chain,60,1376000,2022-10-01,True,0
+CUST0088,Customer 088,Kaliningrad,North-West,chain,60,2118000,2023-05-02,False,1
+CUST0089,Customer 089,Moscow,Central,chain,30,2333000,2020-12-11,False,0
+CUST0090,Customer 090,Moscow,Central,indie,60,267000,2024-07-12,False,1
+CUST0091,Customer 091,Tula,Central,indie,30,373000,2022-06-02,True,0
+CUST0092,Customer 092,Saint Petersburg,North-West,horeca,60,360000,2023-08-27,True,0
+CUST0093,Customer 093,Saint Petersburg,North-West,horeca,90,624000,2021-01-16,False,0
+CUST0094,Customer 094,Samara,Volga,horeca,60,495000,2024-09-03,False,1
+CUST0095,Customer 095,Samara,Volga,indie,30,382000,2021-06-16,False,0
+CUST0096,Customer 096,Saint Petersburg,North-West,indie,60,64000,2024-05-11,False,0
+CUST0097,Customer 097,Saint Petersburg,North-West,chain,60,1515000,2024-01-20,False,1
+CUST0098,Customer 098,Moscow,Central,chain,60,1169000,2024-08-30,False,1
+CUST0099,Customer 099,Kazan,Volga,chain,90,1911000,2022-07-25,False,1
+CUST0100,Customer 100,Saint Petersburg,North-West,chain,60,1758000,2022-06-21,False,0
+CUST0101,Customer 101,Moscow,Central,indie,60,82000,2020-12-13,False,0
+CUST0102,Customer 102,Saint Petersburg,North-West,horeca,60,394000,2020-10-22,False,0
+CUST0103,Customer 103,Kaliningrad,North-West,chain,60,1802000,2020-09-29,True,0
+CUST0104,Customer 104,Moscow,Central,horeca,30,656000,2022-04-02,False,2
+CUST0105,Customer 105,Kazan,Volga,horeca,60,676000,2021-08-15,False,2
+CUST0106,Customer 106,Kazan,Volga,chain,90,1713000,2022-03-10,False,0
+CUST0107,Customer 107,Yekaterinburg,Ural,indie,60,58000,2021-08-16,False,0
+CUST0108,Customer 108,Samara,Volga,chain,60,2365000,2022-07-02,False,2
+CUST0109,Customer 109,Samara,Volga,indie,30,221000,2021-03-29,True,0
+CUST0110,Customer 110,Saint Petersburg,North-West,chain,90,2340000,2025-03-22,False,2
+CUST0111,Customer 111,Yekaterinburg,Ural,indie,30,317000,2025-04-27,False,1
+CUST0112,Customer 112,Kazan,Volga,indie,30,134000,2021-04-03,True,0
+CUST0113,Customer 113,Saint Petersburg,North-West,indie,60,193000,2022-01-21,False,0
+CUST0114,Customer 114,Samara,Volga,indie,60,52000,2022-01-18,False,0
+CUST0115,Customer 115,Saint Petersburg,North-West,indie,30,321000,2021-04-03,False,0
+CUST0116,Customer 116,Kazan,Volga,indie,30,103000,2020-09-01,False,0
+CUST0117,Customer 117,Yekaterinburg,Ural,indie,60,74000,2024-06-21,True,0
+CUST0118,Customer 118,Novosibirsk,Siberia,chain,90,1793000,2023-07-10,True,0
+CUST0119,Customer 119,Novosibirsk,Siberia,horeca,60,564000,2021-09-18,False,0
+CUST0120,Customer 120,Kazan,Volga,horeca,30,899000,2023-01-21,False,0
+CUST0121,Customer 121,Kazan,Volga,indie,30,161000,2023-09-30,True,0
+CUST0122,Customer 122,Yekaterinburg,Ural,horeca,60,415000,2021-02-07,False,1
+CUST0123,Customer 123,Saint Petersburg,North-West,horeca,60,462000,2025-03-07,False,0
+CUST0124,Customer 124,Chelyabinsk,Ural,indie,60,362000,2022-05-23,True,0
+CUST0125,Customer 125,Kazan,Volga,horeca,30,550000,2022-03-10,True,0
+CUST0126,Customer 126,Moscow,Central,chain,90,2026000,2020-11-22,False,0
+CUST0127,Customer 127,Moscow,Central,horeca,60,260000,2022-11-10,False,2
+CUST0128,Customer 128,Chelyabinsk,Ural,horeca,30,764000,2021-11-02,False,0
+CUST0129,Customer 129,Moscow,Central,chain,90,1979000,2022-02-21,False,1
+CUST0130,Customer 130,Tula,Central,horeca,30,425000,2022-03-09,False,0
+CUST0131,Customer 131,Saint Petersburg,North-West,horeca,30,214000,2021-02-10,False,0
+CUST0132,Customer 132,Moscow,Central,horeca,60,892000,2021-04-03,False,0
+CUST0133,Customer 133,Saint Petersburg,North-West,horeca,90,806000,2022-06-26,False,2
+CUST0134,Customer 134,Yekaterinburg,Ural,indie,30,127000,2021-06-14,False,0
+CUST0135,Customer 135,Moscow,Central,horeca,60,563000,2021-02-22,False,1
+CUST0136,Customer 136,Chelyabinsk,Ural,indie,30,67000,2021-08-28,True,0
+CUST0137,Customer 137,Chelyabinsk,Ural,indie,30,315000,2022-04-22,False,1
+CUST0138,Customer 138,Saint Petersburg,North-West,horeca,30,353000,2021-02-14,False,0
+CUST0139,Customer 139,Moscow,Central,horeca,30,199000,2020-11-28,False,0
+CUST0140,Customer 140,Samara,Volga,horeca,60,278000,2021-01-24,False,2
+CUST0141,Customer 141,Moscow,Central,indie,30,377000,2020-12-01,False,0
+CUST0142,Customer 142,Saint Petersburg,North-West,indie,30,287000,2022-03-15,True,0
+CUST0143,Customer 143,Krasnodar,South,indie,60,111000,2021-09-05,False,0
+CUST0144,Customer 144,Krasnodar,South,horeca,30,191000,2022-05-04,False,0
+CUST0145,Customer 145,Yekaterinburg,Ural,indie,30,360000,2021-01-05,False,2
+CUST0146,Customer 146,Saint Petersburg,North-West,horeca,30,236000,2022-10-19,False,1
+CUST0147,Customer 147,Samara,Volga,indie,30,313000,2025-03-29,False,1
+CUST0148,Customer 148,Yekaterinburg,Ural,chain,60,492000,2024-01-12,False,0
+CUST0149,Customer 149,Saint Petersburg,North-West,indie,90,332000,2020-09-27,False,0
+CUST0150,Customer 150,Samara,Volga,indie,30,389000,2022-03-25,False,0
+CUST0151,Customer 151,Moscow,Central,chain,60,1074000,2021-05-12,False,0
+CUST0152,Customer 152,Moscow,Central,indie,30,175000,2021-07-18,False,0
+CUST0153,Customer 153,Kazan,Volga,chain,60,2358000,2024-11-12,False,0
+CUST0154,Customer 154,Moscow,Central,indie,30,211000,2022-01-03,False,0
+CUST0155,Customer 155,Moscow,Central,chain,60,1195000,2022-10-02,False,0
+CUST0156,Customer 156,Chelyabinsk,Ural,indie,60,125000,2020-11-11,True,0
+CUST0157,Customer 157,Krasnodar,South,chain,90,2347000,2025-04-05,False,1
+CUST0158,Customer 158,Kazan,Volga,indie,60,380000,2021-05-10,False,0
+CUST0159,Customer 159,Chelyabinsk,Ural,indie,30,63000,2021-06-14,False,1
+CUST0160,Customer 160,Krasnodar,South,indie,30,310000,2022-02-14,False,1
+CUST0161,Customer 161,Moscow,Central,indie,30,51000,2021-11-04,False,1
+CUST0162,Customer 162,Saint Petersburg,North-West,indie,30,180000,2025-04-20,True,0
+CUST0163,Customer 163,Saint Petersburg,North-West,indie,90,223000,2023-05-08,False,0
+CUST0164,Customer 164,Moscow,Central,horeca,90,290000,2024-12-24,False,1
+CUST0165,Customer 165,Yekaterinburg,Ural,indie,30,85000,2022-08-22,False,1
+CUST0166,Customer 166,Saint Petersburg,North-West,chain,60,2462000,2021-05-26,False,1
+CUST0167,Customer 167,Kaliningrad,North-West,indie,60,196000,2022-08-13,False,0
+CUST0168,Customer 168,Moscow,Central,chain,30,1037000,2021-03-28,False,2
+CUST0169,Customer 169,Moscow,Central,indie,30,212000,2021-09-18,False,1
+CUST0170,Customer 170,Novosibirsk,Siberia,indie,30,181000,2022-08-26,False,0
+CUST0171,Customer 171,Moscow,Central,horeca,30,310000,2020-09-13,False,0
+CUST0172,Customer 172,Moscow,Central,horeca,60,860000,2021-09-13,False,0
+CUST0173,Customer 173,Tula,Central,indie,30,278000,2021-07-14,False,1
+CUST0174,Customer 174,Kazan,Volga,indie,30,200000,2022-08-08,False,0
+CUST0175,Customer 175,Kazan,Volga,horeca,30,180000,2024-07-15,False,1
+CUST0176,Customer 176,Kazan,Volga,indie,60,65000,2023-11-27,False,2
+CUST0177,Customer 177,Moscow,Central,indie,30,70000,2022-04-01,False,1
+CUST0178,Customer 178,Tula,Central,chain,60,2323000,2022-10-03,False,1
+CUST0179,Customer 179,Chelyabinsk,Ural,chain,60,532000,2020-07-25,False,2
+CUST0180,Customer 180,Samara,Volga,chain,30,1000000,2021-09-12,False,2
+CUST0181,Customer 181,Samara,Volga,indie,90,297000,2023-04-19,False,1
+CUST0182,Customer 182,Samara,Volga,horeca,60,857000,2023-11-04,False,0
+CUST0183,Customer 183,Yekaterinburg,Ural,indie,60,364000,2020-08-15,False,2
+CUST0184,Customer 184,Moscow,Central,indie,30,209000,2021-10-31,False,0
+CUST0185,Customer 185,Saint Petersburg,North-West,horeca,60,208000,2021-03-13,False,1
+CUST0186,Customer 186,Kazan,Volga,indie,30,264000,2024-12-10,True,0
+CUST0187,Customer 187,Saint Petersburg,North-West,indie,60,126000,2024-11-26,False,0
+CUST0188,Customer 188,Chelyabinsk,Ural,horeca,30,186000,2021-07-31,True,0
+CUST0189,Customer 189,Kaliningrad,North-West,horeca,60,834000,2022-01-20,True,0
+CUST0190,Customer 190,Yekaterinburg,Ural,horeca,90,613000,2025-01-03,False,2
+CUST0191,Customer 191,Chelyabinsk,Ural,chain,60,590000,2022-08-27,False,0
+CUST0192,Customer 192,Kazan,Volga,chain,60,2018000,2022-02-22,False,1
+CUST0193,Customer 193,Novosibirsk,Siberia,indie,30,278000,2022-06-24,True,0
+CUST0194,Customer 194,Kazan,Volga,horeca,30,276000,2025-02-06,False,2
+CUST0195,Customer 195,Chelyabinsk,Ural,horeca,60,523000,2021-07-08,False,0
+CUST0196,Customer 196,Saint Petersburg,North-West,indie,30,220000,2023-03-26,True,0
+CUST0197,Customer 197,Kazan,Volga,indie,30,129000,2022-05-07,False,0
+CUST0198,Customer 198,Kazan,Volga,indie,30,363000,2021-09-28,False,0
+CUST0199,Customer 199,Moscow,Central,indie,30,323000,2021-02-20,False,0
+CUST0200,Customer 200,Saint Petersburg,North-West,horeca,60,410000,2022-03-15,False,1

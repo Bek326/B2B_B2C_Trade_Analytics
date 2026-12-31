@@ -1,0 +1,51 @@
+product_id,name,category,sub_category,cost_rub,wholesale_price_rub,retail_price_rub,margin_pct,margin_band
+P001,Drinks 01,Food,Drinks,53.89,67.4,97.27,20.0,Medium
+P002,Drinks 02,Food,Drinks,68.62,74.47,109.74,7.9,Low
+P003,Drinks 03,Food,Drinks,50.39,71.42,89.51,29.4,High
+P004,Drinks 04,Food,Drinks,34.71,42.28,61.77,17.9,Medium
+P005,Drinks 05,Food,Drinks,49.22,70.63,94.31,30.3,High
+P006,Drinks 06,Food,Drinks,34.63,45.23,55.93,23.4,Medium
+P007,Drinks 07,Food,Drinks,67.02,90.02,127.57,25.5,High
+P008,Drinks 08,Food,Drinks,37.06,55.81,81.05,33.6,High
+P009,Grocery 01,Food,Grocery,62.88,71.27,95.6,11.8,Low
+P010,Grocery 02,Food,Grocery,85.02,94.72,132.38,10.2,Low
+P011,Grocery 03,Food,Grocery,166.98,251.21,327.76,33.5,High
+P012,Grocery 04,Food,Grocery,54.32,68.74,87.25,21.0,Medium
+P013,Grocery 05,Food,Grocery,70.86,89.87,114.94,21.2,Medium
+P014,Grocery 06,Food,Grocery,94.75,118.42,170.11,20.0,Medium
+P015,Grocery 07,Food,Grocery,47.42,56.43,81.06,16.0,Medium
+P016,Grocery 08,Food,Grocery,80.83,99.1,128.33,18.4,Medium
+P017,Grocery 09,Food,Grocery,103.05,114.08,145.11,9.7,Low
+P018,Snacks 01,Food,Snacks,59.51,84.37,117.52,29.5,High
+P019,Snacks 02,Food,Snacks,33.34,47.17,63.18,29.3,High
+P020,Snacks 03,Food,Snacks,45.5,50.37,62.95,9.7,Low
+P021,Snacks 04,Food,Snacks,41.74,52.85,72.24,21.0,Medium
+P022,Snacks 05,Food,Snacks,51.07,68.67,93.66,25.6,High
+P023,Snacks 06,Food,Snacks,76.0,90.13,110.68,15.7,Medium
+P024,Snacks 07,Food,Snacks,48.65,55.61,73.75,12.5,Medium
+P025,Detergents 01,Cleaning,Detergents,101.61,117.08,144.61,13.2,Medium
+P026,Detergents 02,Cleaning,Detergents,199.31,235.37,327.66,15.3,Medium
+P027,Detergents 03,Cleaning,Detergents,140.27,198.66,276.68,29.4,High
+P028,Detergents 04,Cleaning,Detergents,146.7,209.89,265.18,30.1,High
+P029,Detergents 05,Cleaning,Detergents,143.74,155.7,219.2,7.7,Low
+P030,Detergents 06,Cleaning,Detergents,198.54,221.85,299.56,10.5,Low
+P031,Detergents 07,Cleaning,Detergents,198.07,272.19,363.65,27.2,High
+P032,Detergents 08,Cleaning,Detergents,158.94,188.3,260.58,15.6,Medium
+P033,Soap 01,Cleaning,Soap,32.65,35.33,44.19,7.6,Low
+P034,Soap 02,Cleaning,Soap,42.44,62.65,87.83,32.3,High
+P035,Soap 03,Cleaning,Soap,53.7,80.83,114.98,33.6,High
+P036,Soap 04,Cleaning,Soap,82.06,103.04,133.0,20.4,Medium
+P037,Soap 05,Cleaning,Soap,43.21,63.66,85.21,32.1,High
+P038,Soap 06,Cleaning,Soap,32.16,38.17,52.32,15.7,Medium
+P039,Soap 07,Cleaning,Soap,49.47,71.79,101.74,31.1,High
+P040,Tissue 01,Paper goods,Tissue,75.23,93.84,129.79,19.8,Medium
+P041,Tissue 02,Paper goods,Tissue,169.1,228.61,283.92,26.0,High
+P042,Tissue 03,Paper goods,Tissue,98.49,104.4,140.78,5.7,Low
+P043,Tissue 04,Paper goods,Tissue,126.36,140.18,174.79,9.9,Low
+P044,Tissue 05,Paper goods,Tissue,58.56,65.7,95.96,10.9,Low
+P045,Tissue 06,Paper goods,Tissue,79.33,95.71,131.47,17.1,Medium
+P046,Stationery 01,Paper goods,Stationery,50.55,75.83,102.02,33.3,High
+P047,Stationery 02,Paper goods,Stationery,61.96,66.9,90.08,7.4,Low
+P048,Stationery 03,Paper goods,Stationery,166.43,248.01,339.44,32.9,High
+P049,Stationery 04,Paper goods,Stationery,24.46,28.57,37.32,14.4,Medium
+P050,Stationery 05,Paper goods,Stationery,46.97,58.74,71.99,20.0,Medium

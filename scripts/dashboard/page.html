@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B2B и B2C торговля: где компания зарабатывает</title>
+<meta name="description" content="Дашборд по выручке, прибыли, товарам и оплатам дистрибьютора за 2023–2025 годы">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='8' width='4' height='7' rx='1' fill='%23257de0'/><rect x='6' y='4' width='4' height='11' rx='1' fill='%23257de0'/><rect x='11' y='1' width='4' height='14' rx='1' fill='%23f47230'/></svg>">
+<style>
+/*STYLE*/
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div><h1>B2B и B2C торговля: где компания зарабатывает</h1><p>Дистрибьютор товаров повседневного спроса продаёт оптом сетям, ресторанам и магазинам, а также напрямую покупателям через сайт и приложение. 2023–2025 годы, 50 товаров.</p></div>
+<nav><a class="btn" id="home" hidden>Все проекты</a><a class="btn" id="code" hidden>Код на GitHub</a><button class="btn" id="theme" type="button">Тема</button></nav>
+</header>
+<main>
+<section aria-labelledby="h-main"><h2 id="h-main">Главные выводы</h2><p class="muted">За всё время. Фильтры ниже на выводы не влияют.</p>
+<ul class="insights">
+<!--INSIGHTS-->
+</ul></section>
+<div class="filters"><label>Период <select id="f-period"><option value="all">Всё время</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option></select></label><label>Категория <select id="f-category"><option value="all">Все категории</option><option value="Food">Продукты</option><option value="Cleaning">Бытовая химия</option><option value="Paper goods">Бумага и канцтовары</option></select></label></div>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid"><section class="card w7" id="c-revenue"></section><section class="card w5" id="c-profit"></section><section class="card " id="c-top"></section><section class="card " id="c-matrix"></section><section class="card " id="c-segments"></section><section class="card " id="c-terms"></section><section class="card wide" id="c-late"></section></div>
+<section aria-labelledby="h-model"><h2 id="h-model">Прогноз и отток</h2><p class="muted">Модели обучены на всех данных, фильтры на них не действуют.</p><div class="grid"><section class="card w7" id="c-forecast"></section><section class="card w5" id="c-churn"></section></div></section>
+</main>
+<footer>
+<p>Данные синтетические: их создаёт <code>scripts/00_generate_data.py</code>. Числа показывают метод анализа, а не результаты реальной компании.</p><p>Валовая прибыль равна выручке за вычетом себестоимости товара. Возвращённые заказы B2C исключены из выручки и прибыли. Оплата считается поздней, если деньги пришли после срока по договору.</p>
+</footer>
+</div>
+<div id="tip" role="status"></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+/*CHARTS*/
+</script>
+<script>
+/*APP*/
+</script>
+</body>
+</html>

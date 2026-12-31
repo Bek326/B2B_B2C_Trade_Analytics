@@ -1,0 +1,38 @@
+// Меры DAX: B2B_B2C_Trade_Analytics
+// Моделирование > Создать меру. Каждая мера начинается с имени и знака равенства.
+// Таблицы и связи: B2B_B2C_Trade_Analytics.md
+
+// Выручка и прибыль. Возвраты B2C дают ноль выручки и прибыли.
+B2B Revenue = SUM(b2b_orders[net_value_rub])
+B2C Revenue = SUM(b2c_orders[net_revenue_rub])
+Total Revenue = [B2B Revenue] + [B2C Revenue]
+B2B Profit = SUM(b2b_orders[gross_profit_rub])
+B2C Profit = SUM(b2c_orders[gross_profit_rub])
+Total Profit = [B2B Profit] + [B2C Profit]
+B2B Margin = DIVIDE([B2B Profit], [B2B Revenue])
+B2C Margin = DIVIDE([B2C Profit], [B2C Revenue])
+Total Margin = DIVIDE([Total Profit], [Total Revenue])
+B2B Revenue Share = DIVIDE([B2B Revenue], [Total Revenue])
+B2B Profit Share = DIVIDE([B2B Profit], [Total Profit])
+
+// Заказы и средний чек
+B2B Orders = COUNTROWS(b2b_orders)
+B2C Orders = CALCULATE(COUNTROWS(b2c_orders), b2c_orders[returned] = FALSE())
+B2B AOV = DIVIDE([B2B Revenue], [B2B Orders])
+B2C AOV = DIVIDE([B2C Revenue], [B2C Orders])
+B2B Avg Discount = AVERAGE(b2b_orders[discount_pct]) / 100
+
+// Оплаты
+Invoices = COUNTROWS(b2b_payments)
+Late Invoices = CALCULATE(COUNTROWS(b2b_payments), b2b_payments[is_late] = TRUE())
+Late Share = DIVIDE([Late Invoices], [Invoices])
+Late Amount = CALCULATE(SUM(b2b_payments[amount_rub]), b2b_payments[is_late] = TRUE())
+Avg Days To Pay = AVERAGE(b2b_payments[days_to_pay])
+
+// Товары
+A Class Profit Share = DIVIDE(CALCULATE([Total Profit], products[abc_class] = "A"), [Total Profit])
+Top 10 Profit Share = DIVIDE(CALCULATE([Total Profit], TOPN(10, ALL(products), [Total Profit], DESC)), CALCULATE([Total Profit], ALL(products)))
+
+// Динамика к прошлому году
+Revenue PY = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(dim_date[date]))
+Revenue YoY = DIVIDE([Total Revenue] - [Revenue PY], [Revenue PY])

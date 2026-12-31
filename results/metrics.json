@@ -1,0 +1,96 @@
+{
+  "channels": {
+    "b2b_revenue": 25368729.81,
+    "b2b_gross_profit": 2942262.74,
+    "b2b_orders": 6330.0,
+    "b2b_average_order": 4007.698232,
+    "b2b_customers": 197.0,
+    "b2b_margin_pct": 11.59799,
+    "b2b_share_of_revenue_pct": 82.25969,
+    "b2b_share_of_gross_profit_pct": 59.733887,
+    "b2c_revenue": 5471077.52,
+    "b2c_gross_profit": 1983354.68,
+    "b2c_orders": 10802.0,
+    "b2c_average_order": 506.487458,
+    "b2c_customers": 4146.0,
+    "b2c_margin_pct": 36.251628,
+    "b2c_share_of_revenue_pct": 17.74031,
+    "b2c_share_of_gross_profit_pct": 40.266113
+  },
+  "segments": {
+    "chain_margin_pct": 8.468208,
+    "chain_discount": 12.248333,
+    "chain_revenue_share_pct": 56.753902,
+    "chain_profit_share_pct": 41.438548,
+    "horeca_margin_pct": 14.586565,
+    "horeca_discount": 6.538141,
+    "horeca_revenue_share_pct": 22.295884,
+    "horeca_profit_share_pct": 28.041097,
+    "indie_margin_pct": 16.895998,
+    "indie_discount": 2.797808,
+    "indie_revenue_share_pct": 20.950214,
+    "indie_profit_share_pct": 30.520356
+  },
+  "payments": {
+    "avg_days_to_pay": 52.462401,
+    "late_share": 0.391153,
+    "avg_days_late": 15.272617,
+    "late_amount_rub": 10685095.36,
+    "late_share_chain": 0.482895,
+    "late_share_horeca": 0.442193,
+    "late_share_indie": 0.266863,
+    "chi2_p_late_by_segment": 0.0
+  },
+  "churn_vs_payment": {
+    "churn_mostly_late": 0.422535,
+    "churn_on_time": 0.221239,
+    "fisher_p": 0.004858,
+    "n_mostly_late": 71,
+    "n_on_time": 113
+  },
+  "abc_xyz": {
+    "A_skus": 23,
+    "B_skus": 12,
+    "C_skus": 15,
+    "A_profit_share_pct": 81.444788,
+    "B_profit_share_pct": 13.588707,
+    "C_profit_share_pct": 4.966505,
+    "top10_profit_share_pct": 50.668086,
+    "X_skus": 12,
+    "Y_skus": 32,
+    "Z_skus": 6
+  },
+  "b2c_repeat": {
+    "organic": 0.689582,
+    "campaign": 0.491861,
+    "app": 0.665422,
+    "web": 0.563868,
+    "chi2_p": 0.0,
+    "customers": 3304
+  },
+  "forecast": {
+    "best_model": "Holt-Winters",
+    "best_mape_pct": 7.075664,
+    "windows": 7,
+    "next_6m_rub": 5682532.175947,
+    "same_6m_last_year_rub": 5360760.27,
+    "growth_pct": 6.002356,
+    "mape_Holt-Winters": 7.075664,
+    "mape_Same month last year x growth": 7.342016,
+    "mape_Last month repeated": 12.53604,
+    "mape_Same month last year": 15.588394
+  },
+  "churn_model": {
+    "best_model": "Random forest",
+    "roc_auc": 0.762897,
+    "roc_auc_low": 0.685954,
+    "roc_auc_high": 0.833688,
+    "pr_auc": 0.202341,
+    "base_rate": 0.086957,
+    "top20_capture": 0.458333,
+    "top20_rate": 0.2,
+    "test_rows": 276,
+    "test_churned": 24,
+    "train_rows": 941
+  }
+}
