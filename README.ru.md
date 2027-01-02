@@ -4,12 +4,12 @@
 
 Дистрибьютор товаров повседневного спроса продаёт оптом сетям, ресторанам и магазинам, а также напрямую покупателям через сайт и приложение. Проект отвечает, какой канал и какие клиенты приносят прибыль, кто платит с опозданием и чего ждать в следующие полгода.
 
-**[Открыть интерактивный дашборд](https://Bek326.github.io/B2B_B2C_Trade_Analytics/)** · [Все проекты](https://Bek326.github.io/DA_Portfolio/)
+**[Открыть интерактивный дашборд](https://Bek326.github.io/B2B_B2C_Trade_Analytics/ru.html)** · [Все проекты](https://Bek326.github.io/DA_Portfolio/ru.html)
 
-<a href="https://Bek326.github.io/B2B_B2C_Trade_Analytics/">
+<a href="https://Bek326.github.io/B2B_B2C_Trade_Analytics/ru.html">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/dashboard_dark.png">
-    <img src="images/dashboard.png" alt="Дашборд: выводы, показатели, выручка и прибыль по месяцам, топ товаров, матрица ABC и XYZ" width="900">
+    <source media="(prefers-color-scheme: dark)" srcset="images/dashboard_ru_dark.png">
+    <img src="images/dashboard_ru.png" alt="Дашборд: выводы, показатели, выручка и прибыль по месяцам, топ товаров, матрица ABC и XYZ" width="900">
   </picture>
 </a>
 
@@ -55,7 +55,7 @@ pip install -r requirements.txt
 python -m streamlit run app/streamlit_dashboard.py
 ```
 
-HTML-дашборд работает без установки: откройте `docs/index.html` в браузере.
+HTML-дашборд работает без установки: откройте `docs/ru.html` в браузере.
 
 Чтобы пересчитать всё с нуля:
 
@@ -65,7 +65,7 @@ python scripts/make_trade_nb.py
 python scripts/build_dashboard.py
 ```
 
-Вторая команда выполняет ноутбуки и обновляет `data/processed/` и `results/`, третья собирает `docs/index.html`.
+Вторая команда выполняет ноутбуки и обновляет `data/processed/` и `results/`, третья собирает дашборд на английском (`docs/index.html`) и на русском (`docs/ru.html`).
 
 ### SQL в PostgreSQL
 

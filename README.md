@@ -4,7 +4,7 @@
 
 A distributor of everyday consumer goods sells wholesale to retail chains, restaurants and shops, and directly to consumers through its website and app. This project shows which channel and which customers bring in profit, who pays late, and what to expect over the next six months.
 
-**[Open the interactive dashboard](https://Bek326.github.io/B2B_B2C_Trade_Analytics/)** (interface in Russian) · [All projects](https://Bek326.github.io/DA_Portfolio/)
+**[Open the interactive dashboard](https://Bek326.github.io/B2B_B2C_Trade_Analytics/)** · [All projects](https://Bek326.github.io/DA_Portfolio/)
 
 <a href="https://Bek326.github.io/B2B_B2C_Trade_Analytics/">
   <picture>
@@ -30,7 +30,7 @@ A distributor of everyday consumer goods sells wholesale to retail chains, resta
 | [`Python/`](Python) | Data validation, processing, analysis, forecast and churn model |
 | [`sql/`](sql) | Schema, data loading and analytical queries for PostgreSQL |
 | [`docs/`](docs) | HTML dashboard with filters, tooltips and a dark theme |
-| [`app/`](app) | Streamlit dashboard |
+| [`app/`](app) | Streamlit dashboard (in Russian) |
 | [`Power_BI/`](Power_BI), [`Tableau/`](Tableau) | Files for BI tools |
 | [`scripts/`](scripts) | Data generation, notebook and dashboard builds |
 | [`results/`](results) | Final metrics and model results |
@@ -65,7 +65,7 @@ python scripts/make_trade_nb.py
 python scripts/build_dashboard.py
 ```
 
-The second command runs the notebooks and updates `data/processed/` and `results/`. The third builds `docs/index.html`.
+The second command runs the notebooks and updates `data/processed/` and `results/`. The third builds the dashboard in English (`docs/index.html`) and Russian (`docs/ru.html`).
 
 ### SQL in PostgreSQL
 
