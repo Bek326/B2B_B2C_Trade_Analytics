@@ -1,61 +1,63 @@
-# B2B и B2C торговля: где компания зарабатывает
+# B2B and B2C trade: where the company makes its money
 
-Дистрибьютор товаров повседневного спроса продаёт оптом сетям, ресторанам и магазинам, а также напрямую покупателям через сайт и приложение. Проект отвечает, какой канал и какие клиенты приносят прибыль, кто платит с опозданием и чего ждать в следующие полгода.
+[Русская версия](README.ru.md)
 
-**[Открыть интерактивный дашборд](https://Bek326.github.io/B2B_B2C_Trade_Analytics/)** · [Все проекты](https://Bek326.github.io/DA_Portfolio/)
+A distributor of everyday consumer goods sells wholesale to retail chains, restaurants and shops, and directly to consumers through its website and app. This project shows which channel and which customers bring in profit, who pays late, and what to expect over the next six months.
+
+**[Open the interactive dashboard](https://Bek326.github.io/B2B_B2C_Trade_Analytics/)** (interface in Russian) · [All projects](https://Bek326.github.io/DA_Portfolio/)
 
 <a href="https://Bek326.github.io/B2B_B2C_Trade_Analytics/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/dashboard_dark.png">
-    <img src="images/dashboard.png" alt="Дашборд: выводы, показатели, выручка и прибыль по месяцам, топ товаров, матрица ABC и XYZ" width="900">
+    <img src="images/dashboard.png" alt="Dashboard: findings, metrics, monthly revenue and profit, top products, ABC and XYZ matrix" width="900">
   </picture>
 </a>
 
-## Главные выводы
+## Key findings
 
-| Вывод | Цифры | Что делать |
+| Finding | Numbers | What to do |
 |---|---|---|
-| Опт даёт 82 % выручки, но только 60 % прибыли | Маржа 11,6 % против 36,3 % в рознице | Ставить цель каналам в прибыли, а не в выручке |
-| Сети покупают больше всех и приносят меньше всего с рубля | 57 % выручки опта, 41 % прибыли; скидка 12,2 %, маржа 8,5 % | Привязать скидку сетей к объёму и сроку оплаты |
-| Оплаты часто приходят поздно | 39 % счетов на 10,7 млн ₽, в среднем на 15 дней позже срока; у сетей с отсрочкой 60 дней опаздывают 59 % | Две просрочки подряд считать сигналом для менеджера |
-| Опоздания связаны с уходом клиента | Перестали заказывать 42 % часто опаздывающих и 22 % остальных (p = 0,005) | Звонить клиенту до того, как он замолчал |
-| Прибыль держится на немногих товарах | 10 товаров из 50 дают 51 % прибыли, 15 товаров класса C дают 5 % | Держать запас по классу A, пересмотреть класс C |
+| Wholesale brings in 82% of revenue but only 60% of profit | Margin of 11.6% versus 36.3% in retail | Set channel targets in profit, not revenue |
+| Retail chains buy the most and earn the least per ruble of sales | 57% of wholesale revenue, 41% of its profit; 12.2% discount, 8.5% margin | Tie the chains' discount to order volume and payment time |
+| Payments are often late | 39% of invoices, worth ₽10.7M, arrive an average of 15 days late; for chains with 60-day terms, 59% are late | Treat two late payments in a row as an alert for the account manager |
+| Late payment is linked to losing the customer | 42% of frequent late payers stopped ordering, versus 22% of the rest (p = 0.005) | Call the customer before they go quiet |
+| Profit depends on a few products | 10 of 50 products bring in 51% of profit; the 15 class C products bring in 5% | Keep class A in stock and review class C |
 
-## Что внутри
+## What's inside
 
-| Папка | Содержимое |
+| Folder | Contents |
 |---|---|
-| [`Python/`](Python) | Проверка данных, обработка, анализ, прогноз и модель оттока |
-| [`sql/`](sql) | Схема, загрузка и аналитические запросы для PostgreSQL |
-| [`docs/`](docs) | HTML-дашборд с фильтрами, подсказками и тёмной темой |
-| [`app/`](app) | Дашборд на Streamlit |
-| [`Power_BI/`](Power_BI), [`Tableau/`](Tableau) | Файлы для BI-систем |
-| [`scripts/`](scripts) | Генерация данных, сборка ноутбуков и дашбордов |
-| [`results/`](results) | Итоговые метрики и результаты моделей |
+| [`Python/`](Python) | Data validation, processing, analysis, forecast and churn model |
+| [`sql/`](sql) | Schema, data loading and analytical queries for PostgreSQL |
+| [`docs/`](docs) | HTML dashboard with filters, tooltips and a dark theme |
+| [`app/`](app) | Streamlit dashboard |
+| [`Power_BI/`](Power_BI), [`Tableau/`](Tableau) | Files for BI tools |
+| [`scripts/`](scripts) | Data generation, notebook and dashboard builds |
+| [`results/`](results) | Final metrics and model results |
 
-Данные синтетические: их создаёт [`scripts/00_generate_data.py`](scripts/00_generate_data.py) с фиксированным `seed=42`, повторный запуск даёт те же файлы. Числа показывают метод анализа, а не результаты реальной компании.
+The data is synthetic. [`scripts/00_generate_data.py`](scripts/00_generate_data.py) creates it with a fixed `seed=42`, so running it again gives the same files. The numbers demonstrate the method of analysis, not the results of a real company.
 
-| Файл | Строк | Что в нём |
+| File | Rows | Contents |
 |---|---:|---|
-| `data/products.csv` | 50 | Товары: себестоимость, оптовая и розничная цена |
-| `data/b2b_customers.csv` | 200 | Оптовые клиенты: сегмент, регион, отсрочка |
-| `data/b2b_orders.csv` | 6 330 | Оптовые заказы |
-| `data/b2b_payments.csv` | 6 330 | Счета и даты оплаты |
-| `data/b2c_customers.csv` | 4 200 | Розничные покупатели |
-| `data/b2c_orders.csv` | 11 297 | Розничные заказы, включая возвраты |
+| `data/products.csv` | 50 | Products: unit cost, wholesale and retail price |
+| `data/b2b_customers.csv` | 200 | Wholesale customers: segment, region, payment terms |
+| `data/b2b_orders.csv` | 6,330 | Wholesale orders |
+| `data/b2b_payments.csv` | 6,330 | Invoices and payment dates |
+| `data/b2c_customers.csv` | 4,200 | Retail customers |
+| `data/b2c_orders.csv` | 11,297 | Retail orders, including returns |
 
-## Как запустить
+## How to run
 
-Проверено на Python 3.10. Команды выполняются из корня проекта.
+Tested on Python 3.10. Run the commands from the project root.
 
 ```powershell
 pip install -r requirements.txt
 python -m streamlit run app/streamlit_dashboard.py
 ```
 
-HTML-дашборд работает без установки: откройте `docs/index.html` в браузере.
+The HTML dashboard needs no installation: open `docs/index.html` in a browser.
 
-Чтобы пересчитать всё с нуля:
+To rebuild everything from scratch:
 
 ```powershell
 python scripts/00_generate_data.py
@@ -63,37 +65,37 @@ python scripts/make_trade_nb.py
 python scripts/build_dashboard.py
 ```
 
-Вторая команда выполняет ноутбуки и обновляет `data/processed/` и `results/`, третья собирает `docs/index.html`.
+The second command runs the notebooks and updates `data/processed/` and `results/`. The third builds `docs/index.html`.
 
-### SQL в PostgreSQL
+### SQL in PostgreSQL
 
 ```powershell
 createdb -U postgres trade
 psql -U postgres -d trade -f sql/01_create_tables.sql -f sql/02_load_data.sql -f sql/03_analysis_queries.sql
 ```
 
-Первый файл заново создаёт схемы проекта, второй загружает CSV и работает только через `psql`. Запросы из третьего файла можно выполнять по одному в pgAdmin или DBeaver.
+The first file recreates the project schemas. The second loads the CSV files and works only through `psql`. You can run the queries in the third file one at a time in pgAdmin or DBeaver.
 
-Девять запросов: маржа каналов и сегментов, ABC и XYZ, срок оплаты против договора, цена скидки за раннюю оплату, повторные покупки, связь опозданий с уходом, рост к прошлому году.
+Nine queries: channel and segment margins, ABC and XYZ, actual versus agreed payment time, the cost of the early payment discount, repeat purchases, the link between late payment and churn, and year-over-year growth.
 
-### Power BI и Tableau
+### Power BI and Tableau
 
-- [`Power_BI/HOWTO.md`](Power_BI/HOWTO.md): готовые запросы Power Query, меры DAX, связи и контрольные числа для проверки.
-- [`Tableau/B2B_B2C_Trade_Analytics.twbx`](Tableau/B2B_B2C_Trade_Analytics.twbx): книга с дашбордом и данными внутри, открывается в бесплатном Tableau Public.
+- [`Power_BI/HOWTO.md`](Power_BI/HOWTO.md): ready-made Power Query queries, DAX measures, relationships and control totals for checking (in Russian).
+- [`Tableau/B2B_B2C_Trade_Analytics.twbx`](Tableau/B2B_B2C_Trade_Analytics.twbx): a workbook with the dashboard and its data, which opens in the free Tableau Public.
 
-## Метод
+## Method
 
-- **Прибыль** равна выручке за вычетом себестоимости. Возвращённые розничные заказы исключены.
-- **ABC** делит товары по вкладу в прибыль (80 / 15 / 5 %), **XYZ** по коэффициенту вариации месячного спроса (до 0,5, до 1, выше).
-- **Прогноз.** Четыре метода сравнивались на семи окнах по 6 месяцев. Лучший, Хольт – Уинтерс, ошибается в среднем на 7,1 %. Простое правило «как год назад плюс рост» почти не хуже: 7,3 %. На следующие полгода прогноз 5,68 млн ₽, на 6 % больше, чем год назад.
-- **Отток.** Модель видит только прошлое и предсказывает, перестанет ли клиент заказывать в следующие 90 дней. ROC AUC 0,76. Среди 20 % самых рискованных клиентов находится 46 % ушедших.
+- **Profit** is revenue minus cost of goods. Returned retail orders are excluded.
+- **ABC** groups products by their share of profit (80 / 15 / 5%). **XYZ** groups them by the coefficient of variation of monthly demand (up to 0.5, up to 1, above 1).
+- **Forecast.** Four methods were compared on seven 6-month windows. The best, Holt-Winters, has an average error of 7.1%. A simple "same as last year plus growth" rule is almost as good, at 7.3%. The forecast for the next six months is ₽5.68M, 6% more than a year earlier.
+- **Churn.** The model sees only past data and predicts whether a customer will stop ordering in the next 90 days. ROC AUC is 0.76. The 20% of customers with the highest risk include 46% of those who left.
 
-## Ограничения
+## Limitations
 
-- Модель оттока проверена всего на 24 уходах, поэтому 95 % интервал для ROC AUC широкий: 0,69–0,83.
-- Связь опозданий с уходом не доказывает причину: возможно, у клиента просто плохо идут дела.
-- В прибыли не учтены логистика, реклама и зарплаты.
+- The churn model was tested on only 24 lost customers, so the 95% interval for ROC AUC is wide: 0.69–0.83.
+- The link between late payment and churn does not prove a cause: the customer's business may simply be struggling.
+- Profit does not include logistics, advertising or salaries.
 
-## Автор
+## Author
 
-Валиев Бексултан, аналитик данных. Лицензия [MIT](LICENSE).
+Beksultan Valiev, data analyst. [MIT](LICENSE) license.
